@@ -25,6 +25,11 @@ from typing import TypedDict, NotRequired, Required
 
 # Defining a TypedDict for a user profile
 class UserProfile(TypedDict):
+    """
+    When you're using Python's typing module, a class is often acting as a type
+    annotation (a blueprint for static checkers and IDEs), not a runtime value
+    you're meant to assign with =.
+    """
     username: str
     email: str
     age: NotRequired[int]  # Optional field
